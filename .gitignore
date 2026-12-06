@@ -1,0 +1,4 @@
+.pio/
+test/screens
+test/out/
+*.ppm

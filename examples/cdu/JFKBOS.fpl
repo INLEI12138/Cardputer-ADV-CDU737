@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<flight-plan xmlns="http://www8.garmin.com/xmlschemas/FlightPlan/v1">
+<waypoint-table>
+<waypoint><identifier>KJFK</identifier><type>AIRPORT</type><lat>40.640</lat><lon>-73.779</lon></waypoint>
+<waypoint><identifier>BDR</identifier><type>VOR</type><lat>41.161</lat><lon>-73.124</lon></waypoint>
+<waypoint><identifier>HFD</identifier><type>VOR</type><lat>41.641</lat><lon>-72.547</lon></waypoint>
+<waypoint><identifier>KBOS</identifier><type>AIRPORT</type><lat>42.364</lat><lon>-71.005</lon></waypoint>
+</waypoint-table>
+<route><route-name>JFK BOS</route-name>
+<route-point><waypoint-identifier>KJFK</waypoint-identifier></route-point>
+<route-point><waypoint-identifier>BDR</waypoint-identifier></route-point>
+<route-point><waypoint-identifier>HFD</waypoint-identifier></route-point>
+<route-point><waypoint-identifier>KBOS</waypoint-identifier></route-point>
+</route></flight-plan>

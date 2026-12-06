@@ -1,0 +1,5 @@
+# User nav data / 自定义导航数据
+# Waypoint / 航路点:  IDENT LAT LON   (decimal degrees, S and W negative / 十进制度，南纬西经为负)
+# Airport  / 机场:    APT IDENT LAT LON ELEV_FT RWY,RWY...
+APT KSAN 32.733 -117.190 17 09,27
+TSTWP 35.000 -120.000
